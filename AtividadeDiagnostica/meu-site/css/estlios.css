@@ -1,0 +1,81 @@
+html, body{
+    background-color: #f1f1f1;
+}
+
+/*NAVEGAÇÃO*/
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    width: 50px;
+    background-color: white;
+    border-radius: 10px;
+    position: fixed;
+    height: 95%;
+    align-content: center;
+}
+
+/*FEED*/
+.container{
+    width: 80%;
+    margin: 0 0 0 100px;
+    padding: 10px 0 10px 20px; 
+    background-color: white;
+    border-radius: 10px;
+}
+
+.fotoperfil{
+    width: 40px;
+    border-radius: 10px;
+}
+
+img{
+    display: block;
+    width: 100%;
+}
+
+.perfil{
+    display: flex;
+    gap: 10px;
+}
+
+.nome h3{
+    margin: 0;
+}
+
+.botoes{
+    display: flex;
+}
+
+.btn{
+    background-color: white;
+    border: none;
+    display: flex;
+    cursor: pointer;
+    color: gray;
+    font-size: 20px;
+}
+
+.borda{
+    border-bottom: 5px soilid grey;
+}
+
+/*CABEÇALHO*/
+.enviar{
+    border-radius: 5px;
+    color:#f1f1f1;
+    background-color: black;
+    padding: 5px;
+    cursor: pointer;
+}
+
+textarea{
+    border-radius: 10px;
+}
+
+#editar-perfil{
+    border-radius: 5px;
+    color:#f1f1f1;
+    background-color: black;
+    cursor: pointer;
+}
